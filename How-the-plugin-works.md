@@ -1,0 +1,1 @@
+The plugin works by putting your selected element and other attached [`globalStyles`](https://github.com/DoersGuild/jQuery.print/blob/66ca7772e3c1e0b418e89e1790d85612ae96bd79/jQuery.print.js#L174) in a new, hidden iframe (or window - [see `iframe: false`](https://github.com/DoersGuild/jQuery.print#iframe)) before printing it
