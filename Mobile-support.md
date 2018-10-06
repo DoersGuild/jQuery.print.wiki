@@ -1,0 +1,2 @@
+It should work as expected in Chrome 61+, it was broken due to a browser [bug](https://bugs.chromium.org/p/chromium/issues/detail?id=561438) 
+There's [no js based print support](https://support.mozilla.org/en-US/questions/1089076) on Firefox for Mobile yet - a workaround is to use the `iframe: false` option and ask your users to manually hit print from the firefox options on the print window that opens up
